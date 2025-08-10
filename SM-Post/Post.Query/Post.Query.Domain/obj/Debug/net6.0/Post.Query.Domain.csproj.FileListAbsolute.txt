@@ -1,0 +1,17 @@
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Query\Post.Query.Domain\bin\Debug\net6.0\Post.Query.Domain.deps.json
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Query\Post.Query.Domain\bin\Debug\net6.0\Post.Query.Domain.dll
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Query\Post.Query.Domain\bin\Debug\net6.0\Post.Query.Domain.pdb
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Query\Post.Query.Domain\bin\Debug\net6.0\CQRS.Core.dll
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Query\Post.Query.Domain\bin\Debug\net6.0\Post.Common.dll
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Query\Post.Query.Domain\bin\Debug\net6.0\CQRS.Core.pdb
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Query\Post.Query.Domain\bin\Debug\net6.0\Post.Common.pdb
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Query\Post.Query.Domain\obj\Debug\net6.0\Post.Query.Domain.csproj.AssemblyReference.cache
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Query\Post.Query.Domain\obj\Debug\net6.0\Post.Query.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Query\Post.Query.Domain\obj\Debug\net6.0\Post.Query.Domain.AssemblyInfoInputs.cache
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Query\Post.Query.Domain\obj\Debug\net6.0\Post.Query.Domain.AssemblyInfo.cs
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Query\Post.Query.Domain\obj\Debug\net6.0\Post.Query.Domain.csproj.CoreCompileInputs.cache
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Query\Post.Query.Domain\obj\Debug\net6.0\Post.Que.097346E7.Up2Date
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Query\Post.Query.Domain\obj\Debug\net6.0\Post.Query.Domain.dll
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Query\Post.Query.Domain\obj\Debug\net6.0\refint\Post.Query.Domain.dll
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Query\Post.Query.Domain\obj\Debug\net6.0\Post.Query.Domain.pdb
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Query\Post.Query.Domain\obj\Debug\net6.0\ref\Post.Query.Domain.dll

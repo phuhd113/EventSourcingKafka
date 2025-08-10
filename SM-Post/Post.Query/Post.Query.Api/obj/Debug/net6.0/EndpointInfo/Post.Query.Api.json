@@ -1,0 +1,102 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Post.Query.Api",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/v1/PostLookup": {
+      "get": {
+        "tags": [
+          "PostLookup"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/v1/PostLookup/byId/{postId}": {
+      "get": {
+        "tags": [
+          "PostLookup"
+        ],
+        "parameters": [
+          {
+            "name": "postId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/v1/PostLookup/byAuthor/{author}": {
+      "get": {
+        "tags": [
+          "PostLookup"
+        ],
+        "parameters": [
+          {
+            "name": "author",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/v1/PostLookup/withComments": {
+      "get": {
+        "tags": [
+          "PostLookup"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/v1/PostLookup/withLikes/{numberOfLikes}": {
+      "get": {
+        "tags": [
+          "PostLookup"
+        ],
+        "parameters": [
+          {
+            "name": "numberOfLikes",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": { }
+}

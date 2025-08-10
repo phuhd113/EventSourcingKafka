@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\CQRS-ES",
+    "\\CQRS-ES\\CQRS.Core",
+    "\\SM-Post",
+    "\\SM-Post\\Post.Cmd",
+    "\\SM-Post\\Post.Query",
+    "\\SM-Post\\Post.Query\\Post.Query.Api",
+    "\\SM-Post\\Post.Query\\Post.Query.Infrastructure"
+  ],
+  "PreviewInSolutionExplorer": false
+}

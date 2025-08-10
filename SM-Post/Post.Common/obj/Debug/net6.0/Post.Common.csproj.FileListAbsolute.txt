@@ -1,0 +1,15 @@
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Common\bin\Debug\net6.0\Post.Common.deps.json
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Common\bin\Debug\net6.0\Post.Common.dll
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Common\bin\Debug\net6.0\Post.Common.pdb
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Common\bin\Debug\net6.0\CQRS.Core.dll
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Common\bin\Debug\net6.0\CQRS.Core.pdb
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Common\obj\Debug\net6.0\Post.Common.csproj.AssemblyReference.cache
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Common\obj\Debug\net6.0\Post.Common.GeneratedMSBuildEditorConfig.editorconfig
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Common\obj\Debug\net6.0\Post.Common.AssemblyInfoInputs.cache
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Common\obj\Debug\net6.0\Post.Common.AssemblyInfo.cs
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Common\obj\Debug\net6.0\Post.Common.csproj.CoreCompileInputs.cache
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Common\obj\Debug\net6.0\Post.Com.894DB8FF.Up2Date
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Common\obj\Debug\net6.0\Post.Common.dll
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Common\obj\Debug\net6.0\refint\Post.Common.dll
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Common\obj\Debug\net6.0\Post.Common.pdb
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\SM-Post\Post.Common\obj\Debug\net6.0\ref\Post.Common.dll

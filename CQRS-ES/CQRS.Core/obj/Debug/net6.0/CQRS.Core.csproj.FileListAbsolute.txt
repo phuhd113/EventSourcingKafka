@@ -1,0 +1,12 @@
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\CQRS-ES\CQRS.Core\bin\Debug\net6.0\CQRS.Core.deps.json
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\CQRS-ES\CQRS.Core\bin\Debug\net6.0\CQRS.Core.dll
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\CQRS-ES\CQRS.Core\bin\Debug\net6.0\CQRS.Core.pdb
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\CQRS-ES\CQRS.Core\obj\Debug\net6.0\CQRS.Core.csproj.AssemblyReference.cache
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\CQRS-ES\CQRS.Core\obj\Debug\net6.0\CQRS.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\CQRS-ES\CQRS.Core\obj\Debug\net6.0\CQRS.Core.AssemblyInfoInputs.cache
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\CQRS-ES\CQRS.Core\obj\Debug\net6.0\CQRS.Core.AssemblyInfo.cs
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\CQRS-ES\CQRS.Core\obj\Debug\net6.0\CQRS.Core.csproj.CoreCompileInputs.cache
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\CQRS-ES\CQRS.Core\obj\Debug\net6.0\CQRS.Core.dll
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\CQRS-ES\CQRS.Core\obj\Debug\net6.0\refint\CQRS.Core.dll
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\CQRS-ES\CQRS.Core\obj\Debug\net6.0\CQRS.Core.pdb
+D:\Studying\.NET Microservices CQRS & Event Sourcing with Kafka\MyCode\CQRS-ES\CQRS.Core\obj\Debug\net6.0\ref\CQRS.Core.dll
